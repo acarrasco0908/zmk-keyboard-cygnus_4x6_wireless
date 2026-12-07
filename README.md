@@ -1,6 +1,6 @@
 # ZMK Module Template
 
-This repository contains a template for a ZMK module, as it would most frequently be used. 
+This zmk keyboard module is for the wireless dactyl cygnus 4x6 split keyboard.
 
 ## Usage
 
